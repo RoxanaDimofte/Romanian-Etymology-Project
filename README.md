@@ -37,7 +37,7 @@ Labels used: Latin, Slavic, French, Turkish, Hungarian, Other*
 
 2. REQUIREMENTS
 ---------------
-- processed_chap_1_10.txt
+- processed_chap1_10.txt
 - seed_origins_corrected.csv : manually annotated seed dataset. It must be UTF-8 or UTF-8-with-BOM CSV file and contain these columns: lemma and origin
 - etymology_project.ipynb
 
