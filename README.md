@@ -67,18 +67,18 @@ Before running the Notebook, make sure that all the required files are in the sa
 
 The Notebook creates an "output" directory and writes these files:
 
--before_self-training_predictions.csv
--before_self-training_confusion_matrix.csv
--before_self-training_metrics.json
--before_self-training_confusion_matrix.png
--after_self-training_predictions.csv
--after_self-training_confusion_matrix.csv
--after_self-training_metrics.json
--after_self-training_confusion_matrix.png
--self_training_comparison.json
--surface_forms.csv
--lemma_origins.csv
--origin_summar.json
+- before_self-training_predictions.csv
+- before_self-training_confusion_matrix.csv
+- before_self-training_metrics.json
+- before_self-training_confusion_matrix.png
+- after_self-training_predictions.csv
+- after_self-training_confusion_matrix.csv
+- after_self-training_metrics.json
+- after_self-training_confusion_matrix.png
+- self_training_comparison.json
+- surface_forms.csv
+- lemma_origins.csv
+- origin_summar.json
 
 
 --------
